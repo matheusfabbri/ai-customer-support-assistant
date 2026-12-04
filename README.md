@@ -131,3 +131,39 @@ Version 1.0 - Functional portfolio prototype.
 Developed as a hands-on learning project to demonstrate practical skills in customer support operations, artificial intelligence, and workflow automation.
 
 All test scenarios use simulated customer requests. No actual customer support services are provided.
+
+## Project Demonstration
+
+### Workflow Architecture
+
+The complete Make automation scenario, showing all four modules successfully executed.
+
+![Make Workflow](Workflow.png)
+
+### Test Results
+
+Processed customer support tickets demonstrating classification, priority assessment, sentiment analysis, department assignment, and human review status.
+
+![Test Results](Test-results.png)
+
+### Structured AI Output
+
+Example of the structured AI-generated output after JSON parsing.
+
+![AI Output](ai-output.png)
+
+### Automation Efficiency
+
+A successful end-to-end test execution consumed 4.11 Make credits:
+
+| Module | Credits |
+|---|---:|
+| Google Sheets - Watch New Rows | 1.00 |
+| Make AI Toolkit | 1.11 |
+| JSON - Parse JSON | 1.00 |
+| Google Sheets - Update a Row | 1.00 |
+| **Total** | **4.11** |
+
+Credit consumption may vary depending on AI token usage.
+
+The scenario was tested through manual executions. Continuous scheduled execution remains disabled.
