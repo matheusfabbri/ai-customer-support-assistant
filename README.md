@@ -167,3 +167,36 @@ A successful end-to-end test execution consumed 4.11 Make credits:
 Credit consumption may vary depending on AI token usage.
 
 The scenario was tested through manual executions. Continuous scheduled execution remains disabled.
+
+## Reproducing the Project
+
+The sanitized Make blueprint is available in this repository:
+
+[Download the Make Blueprint](blueprint.json)
+
+### Setup Instructions
+
+1. Create a Make account.
+2. Create a new scenario and import blueprint.json.
+3. Create a Google Form with the customer support fields.
+4. Connect the form to a Google Sheets spreadsheet.
+5. Reproduce the spreadsheet column structure shown in the project documentation.
+6. Configure your own Google Sheets and Make AI connections.
+7. Select your spreadsheet in both Google Sheets modules.
+8. Recreate the JSON data structure using the six output fields defined in the prompt.
+9. Verify the data mappings.
+10. Submit a simulated customer request and execute the scenario manually.
+
+### AI Prompt
+
+The complete AI prompt, including business rules and safety guardrails, is available here:
+
+[View the AI Prompt](prompt.md)
+
+### Privacy and Security
+
+The published blueprint has been sanitized to remove personal information and account-specific identifiers.
+
+Use fictional customer data when testing this prototype. AI-generated responses require human review before use.
+
+The sanitized blueprint has been validated as JSON, but its reimport has not been independently tested.
